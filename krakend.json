@@ -1076,7 +1076,7 @@
       ]
     },
     {
-      "endpoint": "/api/pubmed/aligned-results/{pipelineId}",
+      "endpoint": "/api/knowledge-base/aligned-results/{pipelineId}",
       "method": "GET",
       "output_encoding": "no-op",
       "extra_config": {
@@ -1105,9 +1105,9 @@
       ],
       "backend": [
         {
-          "url_pattern": "/pubmed/aligned-results/{pipelineId}",
+          "url_pattern": "/knowledge-base/aligned-results/{pipelineId}",
           "host": [
-            "http://pubmed-integration:8080"
+            "http://knowledge-base-service:8080"
           ],
           "encoding": "no-op",
           "sd": "static",
@@ -1116,7 +1116,7 @@
       ]
     },
     {
-      "endpoint": "/api/pubmed/synonyms/{pipelineId}/by-name/{name}",
+      "endpoint": "/api/knowledge-base/synonyms/{pipelineId}/by-name/{name}",
       "method": "GET",
       "output_encoding": "no-op",
       "extra_config": {
@@ -1145,9 +1145,9 @@
       ],
       "backend": [
         {
-          "url_pattern": "/pubmed/synonyms/{pipelineId}/by-name/{name}",
+          "url_pattern": "/knowledge-base/synonyms/{pipelineId}/by-name/{name}",
           "host": [
-            "http://pubmed-integration:8080"
+            "http://knowledge-base-service:8080"
           ],
           "encoding": "no-op",
           "sd": "static",
@@ -1156,7 +1156,7 @@
       ]
     },
     {
-      "endpoint": "/api/pubmed/kb-events/{pipelineId}/by-term/{term}",
+      "endpoint": "/api/knowledge-base/kb-events/{pipelineId}/by-term/{term}",
       "method": "GET",
       "output_encoding": "no-op",
       "extra_config": {
@@ -1185,9 +1185,9 @@
       ],
       "backend": [
         {
-          "url_pattern": "/pubmed/kb-events/{pipelineId}/by-term/{term}",
+          "url_pattern": "/knowledge-base/kb-events/{pipelineId}/by-term/{term}",
           "host": [
-            "http://pubmed-integration:8080"
+            "http://knowledge-base-service:8080"
           ],
           "encoding": "no-op",
           "sd": "static",
@@ -1196,7 +1196,7 @@
       ]
     },
     {
-      "endpoint": "/api/pubmed/kb-config",
+      "endpoint": "/api/knowledge-base/kb-config",
       "method": "POST",
       "output_encoding": "no-op",
       "extra_config": {
@@ -1226,9 +1226,9 @@
       ],
       "backend": [
         {
-          "url_pattern": "/pubmed/kb-config",
+          "url_pattern": "/knowledge-base/kb-config",
           "host": [
-            "http://pubmed-integration:8080"
+            "http://knowledge-base-service:8080"
           ],
           "encoding": "no-op",
           "sd": "static",
@@ -1237,7 +1237,7 @@
       ]
     },
     {
-      "endpoint": "/api/pubmed/kb-config/{pipelineId}",
+      "endpoint": "/api/knowledge-base/kb-config/{pipelineId}",
       "method": "GET",
       "output_encoding": "no-op",
       "extra_config": {
@@ -1267,9 +1267,9 @@
       ],
       "backend": [
         {
-          "url_pattern": "/pubmed/kb-config/{pipelineId}",
+          "url_pattern": "/knowledge-base/kb-config/{pipelineId}",
           "host": [
-            "http://pubmed-integration:8080"
+            "http://knowledge-base-service:8080"
           ],
           "encoding": "no-op",
           "sd": "static",
@@ -1278,7 +1278,7 @@
       ]
     },
     {
-      "endpoint": "/api/pubmed/find-roles",
+      "endpoint": "/api/knowledge-base/find-roles",
       "method": "POST",
       "output_encoding": "no-op",
       "extra_config": {
@@ -1308,9 +1308,9 @@
       ],
       "backend": [
         {
-          "url_pattern": "/pubmed/find-roles",
+          "url_pattern": "/knowledge-base/find-roles",
           "host": [
-            "http://pubmed-integration:8080"
+            "http://knowledge-base-service:8080"
           ],
           "encoding": "no-op",
           "sd": "static",
@@ -1319,7 +1319,7 @@
       ]
     },
     {
-      "endpoint": "/api/pubmed/biological-objects/{pipelineId}",
+      "endpoint": "/api/knowledge-base/biological-objects/{pipelineId}",
       "method": "GET",
       "output_encoding": "no-op",
       "extra_config": {
@@ -1349,9 +1349,9 @@
       ],
       "backend": [
         {
-          "url_pattern": "/pubmed/biological-objects/{pipelineId}",
+          "url_pattern": "/knowledge-base/biological-objects/{pipelineId}",
           "host": [
-            "http://pubmed-integration:8080"
+            "http://knowledge-base-service:8080"
           ],
           "encoding": "no-op",
           "sd": "static",
@@ -1360,7 +1360,7 @@
       ]
     },
     {
-      "endpoint": "/api/pubmed/biological-objects/{pipelineId}",
+      "endpoint": "/api/knowledge-base/biological-objects/{pipelineId}",
       "method": "PUT",
       "output_encoding": "no-op",
       "extra_config": {
@@ -1390,9 +1390,9 @@
       ],
       "backend": [
         {
-          "url_pattern": "/pubmed/biological-objects/{pipelineId}",
+          "url_pattern": "/knowledge-base/biological-objects/{pipelineId}",
           "host": [
-            "http://pubmed-integration:8080"
+            "http://knowledge-base-service:8080"
           ],
           "encoding": "no-op",
           "sd": "static",
@@ -1401,7 +1401,7 @@
       ]
     },
     {
-      "endpoint": "/api/pubmed/biological-objects/{pipelineId}/reset",
+      "endpoint": "/api/knowledge-base/biological-objects/{pipelineId}/reset",
       "method": "POST",
       "output_encoding": "no-op",
       "extra_config": {
@@ -1431,9 +1431,9 @@
       ],
       "backend": [
         {
-          "url_pattern": "/pubmed/biological-objects/{pipelineId}/reset",
+          "url_pattern": "/knowledge-base/biological-objects/{pipelineId}/reset",
           "host": [
-            "http://pubmed-integration:8080"
+            "http://knowledge-base-service:8080"
           ],
           "encoding": "no-op",
           "sd": "static",
